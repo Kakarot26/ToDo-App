@@ -1,0 +1,14 @@
+import './App.css'
+import Header from './components/header'
+import Tasks from './components/Tasks'
+
+function App() {
+  return (
+    <>
+    <Header />
+    <Tasks />
+    </>
+  )
+}
+
+export default App

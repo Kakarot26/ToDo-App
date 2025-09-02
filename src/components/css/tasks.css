@@ -1,0 +1,65 @@
+.main {
+    margin: 20px 80px;
+}
+
+.header-tasks {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-tasks a {
+    text-decoration: none;
+    display: block;
+    padding: 5px 20px;
+    color: white;
+    background-color: rgb(92, 160, 92);
+    border-radius: 8px;
+}
+
+.header-tasks a:hover, .header-tasks:focus {
+    scale: 1.01;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.3);
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 2px;
+}
+
+.leftmost p {
+    font-weight: 700;
+}
+
+.leftmost {
+    display: flex;
+    gap: 10px;
+}
+
+.center p {
+    color: slategray;
+}
+
+.rightmost {
+    display: flex;
+    gap: 10px;
+}
+
+.small-circle {
+    background-color: red;
+    margin-top: 5px;
+    width: 15px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.footer a{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    letter-spacing: 0.25px;
+}
